@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+.qiming/
+*.token
+*.pem
+*.key
+*.sqlite*
+*.db
+__pycache__/
+test-results/
+playwright-report/
+启明备份-*.json
+启明备份-*.zip
+启明闪卡-*.csv
+启明笔记-*.md
